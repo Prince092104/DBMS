@@ -1,0 +1,3 @@
+- [x] Modify register_student.php to replace success popup with direct redirect to login_student.php
+- [x] Remove the JavaScript code for success popup in register_student.php
+- [x] Add header redirect after successful registration in register_student.php
